@@ -63,40 +63,6 @@ Each valid vehicle entry increases the count by one.
 -   Observe the Green LED turning ON when a parking slot becomes
     available.
 
-### Observation Table:
-
-Maximum parking capacity = 5 vehicles.
-
-  -------------------------------------------------------------------------
-  S.No.         Operation         Vehicle Count Red LED (Y0)  Green LED
-                                           (D0)               (Y1)
-  ------------- ------------- ----------------- ------------- -------------
-  1             Initial                       0 OFF           ON
-                Condition                                     
-
-  2             First Vehicle                 1 OFF           ON
-                Entry                                         
-
-  3             Second                        2 OFF           ON
-                Vehicle Entry                                 
-
-  4             Third Vehicle                 3 OFF           ON
-                Entry                                         
-
-  5             Fourth                        4 OFF           ON
-                Vehicle Entry                                 
-
-  6             Fifth Vehicle                 5 ON            OFF
-                Entry                                         
-
-  7             One Vehicle                   4 OFF           ON
-                Exit                                          
-
-  8             Second                        3 OFF           ON
-                Vehicle Exit                                  
-  -------------------------------------------------------------------------
-
-
 ### LADDER LOGIC
 
 The ladder logic consists of five networks:
