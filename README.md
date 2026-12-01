@@ -74,6 +74,11 @@ The ladder logic consists of five networks:
 -   Network 5 -- Parking Available Detection using comparison
     instruction.
 
+### Simulations:
+<img width="1190" height="807" alt="image" src="https://github.com/user-attachments/assets/ce79dcf1-dd91-4e01-9325-a916109da75b" />
+
+<img width="1252" height="526" alt="image" src="https://github.com/user-attachments/assets/d782e08f-29e4-4eaa-af5e-ad6b380b3fcd" />
+
 ### Result:
 
 The Car Parking Management System was successfully implemented using Delta ISPsoft
